@@ -1,5 +1,7 @@
 # FitPal - Fitness & Sports App MVP
 
+![image](https://github.com/Ahtritus/FitPal/assets/53258966/0aba404f-9383-4468-b55d-08fc346e3c0f)
+
 ## Table of Contents
 1. ### Introduction
 2. ### User Registration and Profile
@@ -45,12 +47,13 @@ Posts include text descriptions and optional photos.
 - Privacy Settings
 Users can set privacy for their posts (public, friends-only, private).
 
-_**[NOTE: Below images are AI generated and are a very rudimentary POC]**_
 
-![image](https://github.com/Ahtritus/FitPal/assets/53258966/0aba404f-9383-4468-b55d-08fc346e3c0f)
 
 ![image](https://github.com/Ahtritus/FitPal/assets/53258966/c3b2f1f3-131a-47da-85ea-2b139937d8b1)
 
 ![image](https://github.com/Ahtritus/FitPal/assets/53258966/99765ba2-daec-460a-999c-a64763c082b0)
 
 ![image](https://github.com/Ahtritus/FitPal/assets/53258966/a1731532-e020-468f-acc6-cb2de2fc708d)
+
+
+_**[NOTE: Below images are AI generated and are a very rudimentary POC]**_
