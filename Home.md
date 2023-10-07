@@ -56,4 +56,4 @@ Users can set privacy for their posts (public, friends-only, private).
 ![image](https://github.com/Ahtritus/FitPal/assets/53258966/a1731532-e020-468f-acc6-cb2de2fc708d)
 
 
-_**[NOTE: Below images are AI generated and are a very rudimentary POC]**_
+_**[NOTE: All the images are AI generated and are a very rudimentary POC]**_
